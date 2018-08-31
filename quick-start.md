@@ -6,7 +6,7 @@ The vmdk contains Centos 7 with preinstall package to start a simple RENAT test 
 The root password and password of a default user `user01` is `renatpass!`
 
 
-https://drive.google.com/file/d/1OrBL45strHuURZHoRUdbZVgw-D8LA5Y4/view?usp=sharing
+https://drive.google.com/file/d/1OrBL45strHuURZHoRUdbZVgw-D8LA5Y4
 
 Any feedback about this install is very helpful.
 
