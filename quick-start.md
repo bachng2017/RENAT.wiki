@@ -5,7 +5,7 @@ To give RENAT a simple try, the easiest way is to try this vmdk. Using your envi
 The vmdk contains Centos 7/Python3 with preinstall packages to start a simple RENAT test case.
 
 The root password and password of a default user `user01` is `renatpass!`
-The default IP is 10.128.64.10/16 with default GW is set to 10.128.1.1
+The default IP is `10.128.64.10/16` with default GW is set to `10.128.1.1`
 
 https://drive.google.com/file/d/1OrBL45strHuURZHoRUdbZVgw-D8LA5Y4
 
